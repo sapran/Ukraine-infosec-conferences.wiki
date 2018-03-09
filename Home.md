@@ -1,1 +1,1 @@
-Welcome to the Ukraine-infosec-conferences wiki!
+[HOWTO: як розмістити або виправити інформацію](https://github.com/sapran/Ukraine-infosec-conferences/wiki/HOWTO:-як-розмістити-або-виправити-інформацію)
